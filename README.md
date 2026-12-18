@@ -1,6 +1,6 @@
 # Second Circuit public informational site
 
-This repository publishes a static, educational website through GitHub Pages from the `/docs` folder on the `main` branch.
+This repository contains a static, educational website intended for GitHub Pages from the `/docs` folder on the `main` branch.
 
 The public site intentionally has no collection-request form or backend. It does not collect, store, or transmit personal information. Visitors should use their local government or environmental authority to find accepted e-waste collection options.
 
@@ -8,6 +8,6 @@ The global e-waste figures on the site are attributed to UNITAR and ITU's *Globa
 
 The site uses original inline SVG illustrations, local system fonts, and no analytics or third-party scripts. The source citation is an external link that is followed only if a visitor chooses to open it.
 
-## Publishing
+## Enable GitHub Pages
 
-GitHub Pages is configured to deploy the `/docs` folder from `main`. The public website has no server-side processing.
+In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/docs`, then save. GitHub should publish the site at `https://aksh-crypto.github.io/second-circuit-ewaste/` after its first Pages build. The public website has no server-side processing.
